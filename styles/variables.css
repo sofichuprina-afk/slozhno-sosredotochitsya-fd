@@ -1,4 +1,12 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --main-font: 'IBM Plex mono', monospace;
+  --bg-color: #000028;
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --decor-color: #ff0070;
+  --button-hover-color: rgb(255 0 112 / 0.4);
+  --heading-text-color: #000028;
+  --bg-image: url('../images/cover-image-dark.png');
+  --rec-visibility: block;
+}
